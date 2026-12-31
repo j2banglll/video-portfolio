@@ -23,7 +23,7 @@
 */
 window.PORTFOLIO = {
   draft: false,
-  contact: [],
+  contact: [{ label: "jblicong2327@gmail.com", href: "mailto:jblicong2327@gmail.com" }],
   results: [],
   clients: [],
   categoryOrder: ["Cinematic dramas", "Song ads", "Claymation", "UGC", "VSLs", "Reels"],
